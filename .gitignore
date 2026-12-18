@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.log
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+uploads/**
+!uploads/**/
+!uploads/**/.gitkeep
+!uploads/.htaccess
+*.bak
